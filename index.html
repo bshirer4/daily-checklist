@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4a90e2">
+    <meta name="description" content="Daily Health Checklist - Track your daily wellness goals">
+    <title>Daily Checklist</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Daily Checklist</h1>
+            <div class="progress-container">
+                <div class="progress-text" id="progressText">0 of 0 complete</div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="checklist" id="checklist"></div>
+
+            <div class="actions">
+                <button class="btn btn-secondary" id="editBtn">Edit Tasks</button>
+                <button class="btn btn-danger" id="resetBtn">Reset Day</button>
+            </div>
+        </main>
+
+        <!-- Edit Modal -->
+        <div class="modal" id="editModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Edit Tasks</h2>
+                    <button class="close-btn" id="closeModal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p class="help-text">One task per line</p>
+                    <textarea id="taskEditor" rows="15"></textarea>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" id="cancelEdit">Cancel</button>
+                    <button class="btn btn-primary" id="saveEdit">Save</button>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="reset-info" id="resetInfo"></div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
